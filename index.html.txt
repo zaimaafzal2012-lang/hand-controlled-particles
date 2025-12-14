@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>3D Hand-Controlled Particles</title>
+<style>
+body { margin: 0; overflow: hidden; background-color: #000011; }
+canvas { display: block; }
+#controls { position: absolute; top: 10px; left: 10px; color: white; font-family: Arial, sans-serif; z-index: 100; }
+</style>
+</head>
+<body>
+<div id="controls">
+<p>Template: <span id="template-name">Heart</span></p>
+<p>Morphing: <span id="morph-status">0.00</span></p>
+<p>Scale (Simulated): <span id="scale-status">1.00</span></p>
+<p>Hue (Simulated): <span id="hue-status">0.50</span></p>
+<button onclick="morphToNextShape()">Morph Shape</button>
+</div>
+<script type="importmap">
+{
+"imports": {
+"three": "https://unpkg.com/three@0.160.0/build/three.module.js"
+}
+}
+</script>
+<script type="module" src="main.js"></script>
+</body>
+</html>
